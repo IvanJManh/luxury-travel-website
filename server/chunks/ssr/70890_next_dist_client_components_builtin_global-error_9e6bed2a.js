@@ -1,0 +1,3 @@
+module.exports=[30827,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(78977);a.n(d("[project]/Downloads/luxury-travel-website/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},62546,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(78977);a.n(d("[project]/Downloads/luxury-travel-website/node_modules/next/dist/client/components/builtin/global-error.js"))},72304,a=>{"use strict";a.i(30827);var b=a.i(62546);a.n(b)}];
+
+//# sourceMappingURL=70890_next_dist_client_components_builtin_global-error_9e6bed2a.js.map

@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/Downloads_luxury-travel-website_f097529c._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__425df19f._.js")
+R.c("server/chunks/ssr/70890_next_dist_esm_build_templates_app-page_82f45151.js")
+R.c("server/chunks/ssr/[root-of-the-server]__46ed7f9d._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__bdeda322._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__07ae8739._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0896ce88._.js")
+R.c("server/chunks/ssr/70890_next_dist_client_components_a43a8cb0._.js")
+R.c("server/chunks/ssr/70890_next_dist_client_components_builtin_forbidden_f54c678f.js")
+R.c("server/chunks/ssr/6c7f9_luxury-travel-website__next-internal_server_app__not-found_page_actions_c9dad001.js")
+R.m(32570)
+module.exports=R.m(32570).exports

@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/packages/layout,_N_T_/packages/[slug]/layout,_N_T_/packages/[slug]/page,_N_T_/packages/coastal-retreat"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/packages/$d$slug/__PAGE__",
+    "/packages/$d$slug",
+    "/packages",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/contact/page": "/contact",
+  "/destinations/[slug]/page": "/destinations/[slug]",
+  "/destinations/page": "/destinations",
+  "/packages/[slug]/page": "/packages/[slug]",
+  "/packages/page": "/packages",
+  "/page": "/",
+  "/tailor-made/page": "/tailor-made"
+}
